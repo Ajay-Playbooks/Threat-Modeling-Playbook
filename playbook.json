@@ -1,0 +1,12 @@
+{
+  "name": "Threat Modeling Playbook",
+  "repository": "Ajay-Playbooks",
+  "category": "security",
+  "type": "execution-playbook",
+  "tags": [
+    "playbook",
+    "workflow",
+    "execution",
+    "security"
+  ]
+}
